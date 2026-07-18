@@ -8,7 +8,7 @@ Kerala, India
 
 About Me
 
-Motivated third-year Computer Science Engineering student with a strong focus on Flutter development and DevOps. Experienced in building scalable mobile and web applications using AWS and Docker.
+Motivated final-year Computer Science Engineering student with a strong focus on Flutter development and DevOps. Experienced in building scalable mobile and web applications using AWS and Docker.
 
 - Flutter Developer Intern at Srishti Innovative  
 - DevOps Intern at Nest Digital  
